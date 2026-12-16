@@ -2,7 +2,7 @@ import numpy as np
 from tensorflow.keras.models import load_model
 
 import os
-MODEL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dqn_ddos_model.keras")
+MODEL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dqn_ddos_model.h5")
 model = load_model(MODEL_PATH, compile=False)
 def predict_action_with_confidence(state):
     state = np.array(state, dtype=np.float32).reshape(1, -1)
