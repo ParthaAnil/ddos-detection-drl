@@ -1,6 +1,10 @@
 # Real-Time DDoS Detection and Mitigation using Deep Reinforcement Learning
 
-A Deep Q-Network (DQN) agent that watches network traffic metrics and decides, in real time, whether to **allow**, **rate-limit** or **block** traffic. It is set in a Software-Defined Networking (SDN) environment simulated with Mininet and comes with a live Flask dashboard. ![Dashboard showing a detected DDoS attack](dashboard.png)
+A Deep Q-Network (DQN) agent that watches network traffic metrics and decides, in real time, whether to **allow**, **rate-limit** or **block** traffic. It is set in a Software-Defined Networking (SDN) environment simulated with Mininet and comes with a live Flask dashboard.
+
+| Normal traffic | DDoS attack detected |
+|---|---|
+| ![Dashboard during normal traffic](images/dashboard-normal.jpeg) | ![Dashboard blocking a DDoS attack](images/dashboard-attack.jpeg) |
 
 ## How it works
 
@@ -39,7 +43,7 @@ ddos-detection-drl/
 │   ├── environment.py        # State definition and reward function
 │   ├── train.py              # Training loop
 │   ├── inference.py          # Loads the trained model, returns action + confidence
-│   └── dqn_ddos_model.keras  # Trained model
+│   └── dqn_ddos_model.h5  # Trained model
 ├── controller/
 │   └── defence_controller.py # Network state + mitigation decision logic
 ├── mininet_env/
