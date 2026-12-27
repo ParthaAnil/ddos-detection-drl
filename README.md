@@ -102,3 +102,9 @@ Python · TensorFlow / Keras · NumPy · Flask · Mininet (SDN)
 ## Paper
 
 *Real-Time DDoS Attack Detection and Mitigation Using Deep Reinforcement Learning* (IEEE conference paper draft).
+
+## Team
+This project was built by:
+- [Partha Anil](https://github.com/ParthaAnil)
+- [Mithun Mohan](https://github.com/mithunmohan-codes)
+
